@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<rect width="960" height="600" fill="#0B1020"/>
+<text x="58" y="62" font-family="Georgia,serif" font-size="34" fill="#EDE8DC">same sky, different priorities</text>
+<text x="59" y="94" font-family="monospace" font-size="15" fill="#9AB1C9">PLAsTiCC · N = 7,848 · top 10% per observer</text>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#EDE8DC">
+<rect x="60" y="132" width="407" height="171" rx="14" fill="#164943" stroke="#74B8A5"/>
+<rect x="493" y="132" width="407" height="171" rx="14" fill="#253D62" stroke="#8FB3DE"/>
+<rect x="60" y="324" width="407" height="171" rx="14" fill="#5B4424" stroke="#E2B567"/>
+<rect x="493" y="324" width="407" height="171" rx="14" fill="#1A2436" stroke="#5F7696"/>
+<text x="264" y="181" font-size="21">both noticed</text><text x="264" y="253" font-size="61">281</text>
+<text x="696" y="181" font-size="21">statistical observer only</text><text x="696" y="253" font-size="61">504</text>
+<text x="264" y="372" font-size="21">perceptual observer only</text><text x="264" y="446" font-size="61">504</text>
+<text x="696" y="372" font-size="21">neither flagged</text><text x="696" y="446" font-size="61">6,559</text>
+</g>
+<text x="60" y="553" font-family="monospace" font-size="15" fill="#9AB1C9">1,008 objects selected by only one observer</text>
+</svg>
