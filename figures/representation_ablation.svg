@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420">
+<rect width="940" height="420" fill="#0B1020"/>
+<text x="50" y="57" font-family="Georgia,serif" font-size="32" fill="#EDE8DC">change the features, change the shortlist</text>
+<text x="52" y="86" font-family="monospace" font-size="15" fill="#9AB1C9">shape-focused anomaly representation vs. original raw-feature representation</text>
+<rect x="72" y="147" width="784" height="75" rx="9" fill="#253854"/>
+<rect x="72" y="147" width="502" height="75" rx="9" fill="#6EA5A4"/>
+<rect x="574" y="147" width="282" height="75" fill="#B78956"/>
+<text x="316" y="193" font-family="Georgia,serif" font-size="26" text-anchor="middle" fill="#0B1020">503 retained</text>
+<text x="720" y="193" font-family="Georgia,serif" font-size="26" text-anchor="middle" fill="#0B1020">282 changed</text>
+<text x="72" y="268" font-family="monospace" font-size="20" fill="#EDE8DC">64.1% of the original top 785 stayed</text>
+<text x="72" y="317" font-family="monospace" font-size="15" fill="#9AB1C9">not proof that brightness alone caused the shift</text>
+<text x="72" y="353" font-family="Georgia,serif" font-style="italic" font-size="21" fill="#E2B567">okay, the representation mattered more than i expected.</text>
+</svg>
