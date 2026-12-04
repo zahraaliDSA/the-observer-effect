@@ -4,6 +4,8 @@
 
 An independent astronomy/ML experiment using **PLAsTiCC simulated light curves**. I compared a rule-based "perceptual" score (big jumps, rapid changes, apparent brightness) with statistical anomaly detection, then looked at the objects where they disagreed.
 
+![Top-decile observer disagreement](figures/observer_disagreement.svg)
+
 ## What I found
 
 I analyzed **7,848 objects / 1,421,705 observations**, using the full PLAsTiCC training release. Each observer picked the top **785** unusual objects (10%).
