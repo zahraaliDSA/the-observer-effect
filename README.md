@@ -2,6 +2,8 @@
 
 *what does a machine notice in a changing sky that a simple, human-inspired observer misses?*
 
+**Research and experiments:** November 2026 · **First public GitHub release:** December 2026
+
 An independent astronomy/ML experiment using **PLAsTiCC simulated light curves**. I compared a rule-based "perceptual" score (big jumps, rapid changes, apparent brightness) with statistical anomaly detection, then looked at the objects where they disagreed.
 
 ![Top-decile observer disagreement](figures/observer_disagreement.svg)
