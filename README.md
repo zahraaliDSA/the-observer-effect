@@ -23,6 +23,12 @@ I analyzed **7,848 objects / 1,421,705 observations**, using the full PLAsTiCC t
 
 In a separate **100-object review-budget** test, the hybrid shortlist covered **12 of the dataset's 14 simulated classes**, versus 11 for the perceptual ranking and 8 for the statistical ranking. That's *class coverage*, not a discovery rate.
 
+![Measured feature-representation sensitivity](figures/representation_ablation.svg)
+
+## The notebook
+
+Open [the guided notebook](observer_effect_experiment.ipynb) for the full analysis workflow, or inspect [the original Python implementation](scripts/observer_effect.py). The notebook regenerates the detailed PNG diagnostics when run with PLAsTiCC data.
+
 ## How it works
 
 1. Read irregularly sampled, six-passband PLAsTiCC light curves and their errors.
