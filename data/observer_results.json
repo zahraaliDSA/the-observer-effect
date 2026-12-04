@@ -1,0 +1,20 @@
+{
+  "dataset":"PLAsTiCC training light curves (simulated)",
+  "objects":7848,
+  "observations":1421705,
+  "top_k":785,
+  "quadrants":{
+    "shared_anomaly":281,
+    "statistically_hidden":504,
+    "visually_dramatic":504,
+    "shared_background":6559
+  },
+  "raw_shape_top_k_overlap":503,
+  "raw_shape_top_k_overlap_percent":64.0764,
+  "spearman_raw_anomaly_vs_brightness":0.1577,
+  "spearman_perceptual_vs_statistical":0.4990,
+  "embedding":"t-SNE",
+  "attention_budget_100_class_coverage":{
+    "perceptual":11,"statistical":8,"hybrid":12
+  }
+}
